@@ -261,18 +261,7 @@ mark{background:none;color:inherit}
 .contact-title{font:600 clamp(2.5rem,6.6vw,5.4rem)/1 var(--serif);letter-spacing:-.03em;margin:16px 0 clamp(20px,2.6vw,32px)}
 .contact-title span{display:block}
 .contact-title em{font-style:italic;font-weight:500}
-.madlib{font:400 clamp(1.2rem,2vw,1.6rem)/1.9 var(--serif);color:var(--ink2)}
-.madlib input,.madlib textarea{font:600 1.22em/1.2 var(--hand);color:var(--cobalt);border:0;border-bottom:2px solid var(--ink);border-radius:0;background:none;outline:0;padding:0 6px;transition:border-color .3s,background .3s}
-.madlib input{width:8.2em;max-width:100%}
-.madlib input[type=email]{width:10.5em}
-.madlib textarea{display:block;width:100%;margin-top:4px;line-height:1.5;padding-top:4px;resize:vertical;min-height:4.6em}
-.madlib input:focus,.madlib textarea:focus{border-color:var(--cobalt);background:rgba(181,227,59,.22)}
-.madlib ::placeholder{color:#b1ad9d;opacity:1}
-.send{all:unset;display:block;box-sizing:border-box;width:100%;margin-top:22px;cursor:pointer;background:var(--ink);color:var(--lime);text-align:center;padding:17px;border-radius:99px;font:500 1.15rem/1 var(--sans);transition:background .3s,color .3s}
-.send:hover{background:var(--cobalt);color:#fff}
-.send:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px}
-.form-msg{font:500 .95rem/1.4 var(--sans);min-height:1.4em;margin-top:10px;text-align:center;color:var(--ink)}
-.coupon-fine{margin-top:6px;text-align:center;font:italic 400 .9rem var(--serif);color:var(--mute)}
+.contact-note{font:400 clamp(1.2rem,2vw,1.6rem)/1.5 var(--serif);color:var(--ink2)}
 
 /* ---------- footer ---------- */
 .footer{position:relative;padding:22px var(--pad) 26px;overflow:hidden}
@@ -316,10 +305,9 @@ mark{background:none;color:inherit}
 .grow .ring path{transition:stroke-dashoffset .7s cubic-bezier(.6,0,.3,1)}
 .why-row:hover .ring path{stroke-dashoffset:0}
 /* button shine */
-.btn,.send{position:relative;overflow:hidden;isolation:isolate}
-.btn span,.send span{position:relative;z-index:1}
-.btn::after,.send::after{content:"";position:absolute;top:-20%;bottom:-20%;left:-70%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.7),transparent);transform:skewX(-20deg);animation:shine 5.5s ease-in-out infinite;pointer-events:none}
-.send::after{background:linear-gradient(100deg,transparent,rgba(181,227,59,.35),transparent);animation-delay:1.5s}
+.btn{position:relative;overflow:hidden;isolation:isolate}
+.btn span{position:relative;z-index:1}
+.btn::after{content:"";position:absolute;top:-20%;bottom:-20%;left:-70%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.7),transparent);transform:skewX(-20deg);animation:shine 5.5s ease-in-out infinite;pointer-events:none}
 @keyframes shine{0%,72%{left:-70%}100%{left:140%}}
 /* text roll on links */
 .roll{display:inline-flex;flex-direction:column;height:1.25em;line-height:1.25em;overflow:hidden;vertical-align:bottom}
@@ -368,9 +356,6 @@ a:hover>.roll span{transform:translateY(-100%)}
   .grow strong{font-size:21vw}
   .why-row p{padding-bottom:.4em}
   .coupon{transform:none}
-  .madlib{line-height:1.8}
-  .madlib input{width:7.4em}
-  .madlib input[type=email]{width:9.4em}
   .footer-row{justify-content:center;text-align:center}
   .walker{height:64px}
   .walker-shadow{width:40px}
@@ -451,7 +436,7 @@ body.menu-open{overflow:hidden}
 @media (prefers-reduced-motion:reduce){
   .orbit{display:none}
   .statement .w{opacity:1}
-  .tv-rec i,.btn::after,.send::after,.statement em{animation:none}
+  .tv-rec i,.btn::after,.statement em{animation:none}
   .doodle path[pathLength],.rope-note path,.scrib path{stroke-dashoffset:0}
   .svc-more,.svc-top::before{transition:none}
 }

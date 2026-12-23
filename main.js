@@ -126,15 +126,6 @@
   });
   toggle(0, true);
 
-  /* ---------- form (demo: not wired to a backend) ---------- */
-  $('#form').addEventListener('submit', e => {
-    e.preventDefault();
-    const f = e.target, msg = $('#formMsg');
-    if (!f.elements.name.value.trim() || !/^\S+@\S+\.\S+$/.test(f.elements.email.value)) { msg.textContent = 'Please add your name and a valid email address.'; return; }
-    msg.textContent = 'Thank you. (Note: this form is not yet connected to an inbox, so nothing was sent.)';
-    f.reset();
-  });
-
   /* ---------- welcome video ---------- */
   (() => {
     const tv = $('#tv'), vid = $('#tvVideo'); if (!tv || !vid) return;
@@ -415,7 +406,7 @@
   gsap.from(coupon, { yPercent: 12, rotate: 3, scale: .93, ease: 'none', scrollTrigger: { trigger: coupon, start: 'top bottom', end: 'top 40%', scrub: true } });
   gsap.from('.contact-title span', { yPercent: 80, opacity: 0, duration: .8, stagger: .1, ease: 'power4.out', scrollTrigger: { trigger: '.contact-title', start: 'top 80%' } });
   gsap.fromTo('.contact-title em', { '--hi': '0%' }, { '--hi': '100%', duration: .7, ease: 'power2.inOut', scrollTrigger: { trigger: '.contact-title', start: 'top 62%' } });
-  gsap.from('.madlib > *, .coupon-fine', { y: 26, opacity: 0, duration: .6, stagger: .08, ease: 'power3.out', scrollTrigger: { trigger: '.madlib', start: 'top 88%' } });
+  gsap.from('.contact-note', { y: 26, opacity: 0, duration: .6, ease: 'power3.out', scrollTrigger: { trigger: '.contact-note', start: 'top 88%' } });
   // scissors work their way round the dotted line
   const box = { w: 0, h: 0 }, M = 10;
   const measure = () => { box.w = coupon.clientWidth - M * 2; box.h = coupon.clientHeight - M * 2; };
