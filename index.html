@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mumbai Creatives — India's biggest creative agency</title>
+<meta name="description" content="Mumbai Creatives is India's biggest creative agency. Branding, social, film, campaigns and web, built to be noticed.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=17">
+</head>
+<body class="is-loading">
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="loader-row">
+    <span class="loader-word">Going to press</span>
+    <span class="loader-bar"><i id="loaderDot"></i><b id="loaderFill"></b></span>
+    <span class="loader-num"><span id="loaderNum">0</span><sup>%</sup></span>
+  </div>
+  <p class="loader-note">Preparing your proof…</p>
+  <div class="orbit" id="orbit" aria-hidden="true">
+    <img src="assets/work-1.jpg" alt=""><img src="assets/work-5.jpg" alt=""><img src="assets/work-4.jpg" alt=""><img src="assets/work-3.jpg" alt="">
+    <img src="assets/work-2.jpg" alt=""><img src="assets/work-8.jpg" alt=""><img src="assets/work-6.jpg" alt=""><img src="assets/work-7.jpg" alt="">
+  </div>
+</div>
+
+<div class="progress" id="progress"></div>
+<div class="crops" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+<!-- WALKER: the logo guy (see guide.js) -->
+<div class="walker" id="walker" aria-hidden="true">
+  <p class="walker-bubble" id="walkerBubble"></p>
+  <div class="w-air"><div class="w-squash"><div class="w-flip">
+    <img class="p-stand" src="assets/guy-stand.png" alt="">
+    <img class="p-walk" src="assets/guy-walk.png" alt="">
+    <img class="p-jump" src="assets/guy-jump.png" alt="">
+  </div></div></div>
+  <i class="walker-shadow"></i>
+</div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a href="#top" class="nav-logo" aria-label="Mumbai Creatives home"><img class="logo-full" src="assets/logo-small.png" alt="Mumbai Creatives"><img class="logo-text" src="assets/logo-text.png" alt="" aria-hidden="true"></a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="#welcome">Showreel</a>
+    <a href="#services">Services</a>
+    <a href="#work">Work</a>
+    <a href="#why">Why us</a>
+  </nav>
+  <div class="nav-right">
+    <a href="#contact" class="nav-ghost">Contact</a>
+    <a href="#contact" class="btn btn-sm magnetic nav-cta"><span>Start a project</span></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-ico" aria-hidden="true"><i></i><i></i></span><b id="menuLabel">Menu</b></button>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="menu" id="menu" aria-hidden="true" inert>
+  <nav class="menu-links" aria-label="Mobile">
+    <a href="#welcome"><small>01</small><span>Showreel</span></a>
+    <a href="#services"><small>02</small><span>Services</span></a>
+    <a href="#work"><small>03</small><span>Work</span></a>
+    <a href="#why"><small>04</small><span>Why us</span></a>
+    <a href="#contact"><small>05</small><span>Contact</span></a>
+  </nav>
+  <div class="menu-foot">
+    <a href="#contact" class="btn"><span>Start a project</span></a>
+    <p><a href="#">Instagram</a><a href="#">LinkedIn</a><a href="#">Behance</a></p>
+  </div>
+</div>
+
+<main id="top">
+
+<!-- HERO · after Ogilvy: the headline does the selling -->
+<section class="hero" id="hero">
+  <div class="dateline" aria-hidden="true">
+    <span>Mumbai edition</span>
+    <span id="today">Today</span>
+    <span class="dsk">Proof No. 1</span>
+    <span class="dsk">Price: one good brief</span>
+  </div>
+
+  <div class="hero-grid">
+    <h1 class="hero-title" aria-label="India's biggest creative agency makes brands impossible to scroll past.">
+      <span class="line" data-words>India's <mark class="hi">biggest</mark></span>
+      <span class="line" data-words>creative agency makes</span>
+      <span class="line"><span data-words>brands</span> <span class="edit"><s class="cut">easy</s><em class="ins">impossible</em></span></span>
+      <span class="line" data-words>to scroll past.</span>
+    </h1>
+    <div class="hero-side">
+      <p class="lesson"><b>No. 1 · after David Ogilvy</b><span>Five times as many people read the headline as the body copy. So we put the whole pitch in the headline.</span></p>
+      <p class="hero-sub">Brand identity, social, film and integrated campaigns for companies that need to be noticed. Built in Mumbai, delivered across India.</p>
+      <div class="hero-act">
+        <a href="#contact" class="btn magnetic hero-cta"><span>Start a project</span></a>
+        <a href="#welcome" class="more">or watch our showreel <span>↓</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="rope" id="rope" aria-label="What we make">
+    <svg aria-hidden="true"><path id="ropePath"/></svg>
+    <p class="rope-note dsk" aria-hidden="true">recent work, hot off the press. drag to browse <svg viewBox="0 0 60 26" fill="none"><path d="M3 10C18 2 38 4 54 16M44 17L55 17L52 6" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg></p>
+  </div>
+
+  <div class="logos" aria-label="Brands we've worked with">
+    <b class="logos-lab">Trusted by</b>
+    <div class="logos-mask">
+      <div class="logos-track" id="logos">
+        <span class="lg1">AURELIS</span><span class="lg2">Liora</span><span class="lg3">ETERNO JEWELS</span><span class="lg4">rawbuzz</span><span class="lg5">Dogs World</span><span class="lg6">AURELIS MEDIA</span>
+        <span class="lg1" aria-hidden="true">AURELIS</span><span class="lg2" aria-hidden="true">Liora</span><span class="lg3" aria-hidden="true">ETERNO JEWELS</span><span class="lg4" aria-hidden="true">rawbuzz</span><span class="lg5" aria-hidden="true">Dogs World</span><span class="lg6" aria-hidden="true">AURELIS MEDIA</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SHOWREEL · after Saul Bass: the opening is the film -->
+<section class="welcome" id="welcome">
+  <div class="head">
+    <p class="lesson"><b>No. 2 · after Saul Bass</b><span>He turned opening titles into the most memorable part of the film. So we open with ours.</span></p>
+    <h2 class="h2" data-words>Roll the <em>film.</em></h2>
+    <p class="head-sub">A short introduction to who we are and how we work.</p>
+  </div>
+  <figure class="tv" id="tv">
+    <div class="tv-frame">
+      <div class="tv-screen">
+        <video id="tvVideo" src="assets/welcome.mp4" poster="assets/welcome-poster.jpg" muted loop playsinline preload="metadata"></video>
+        <span class="tv-tint"></span><span class="tv-dots"></span>
+        <button class="tv-play" id="tvPlay" type="button" aria-label="Play the showreel with sound"><b>▶</b><em>Play with sound</em></button>
+        <span class="tv-rec"><i></i> MC-TV</span>
+      </div>
+    </div>
+    <div class="tv-bar">
+      <span id="tvTime">00:00</span>
+      <b><i id="tvProg"></i></b>
+      <button type="button" id="tvSound">Sound off</button>
+    </div>
+    <figcaption class="cap"><b>Fig. 1</b>The Mumbai Creatives showreel. Best with the sound on.</figcaption>
+  </figure>
+</section>
+
+<!-- ABOUT · after Bernbach: admit something, then prove it -->
+<section class="about" id="about">
+  <h2 class="statement" id="statement">
+    <span class="row r1">India's biggest creative agency</span>
+    <span class="row r2">runs on strategy, craft, <em>cutting chai</em></span>
+    <span class="row r3">and one house rule.</span>
+  </h2>
+
+  <div class="ad-wrap">
+    <p class="lesson"><b>No. 3 · after Bill Bernbach</b><span>His agency sold a car with a one-word headline: "Lemon." Candour became the most persuasive tool in advertising. Here is ours.</span></p>
+    <article class="ad" id="ad">
+      <div class="ad-stage">
+        <figure class="ad-pic" id="adPic">
+          <div class="dull" aria-hidden="true">
+            <i class="dull-burst">NEW!</i>
+            <b>Quality<br>you can<br>trust.</b>
+            <span>Terms and conditions apply.</span>
+            <em>YOUR LOGO</em>
+          </div>
+          <div class="stamp-pos" aria-hidden="true"><span class="stamp" id="stamp">Rejected</span></div>
+          <figcaption class="cap"><b>Fig. 2</b>The ad we chose not to make.</figcaption>
+        </figure>
+      </div>
+      <h3 class="ad-head">Rejected.</h3>
+      <div class="ad-cols">
+        <p class="dropcap">This ad never ran. It was competent: a tidy layout, the logo in the corner, a reassuring line about quality. Most clients would have approved it in the first round.</p>
+        <p>That was the problem. It looked like an ad, and audiences have learned to ignore anything that looks like an ad.</p>
+        <p>So we set it aside. That is our one house rule: if the work looks like advertising, we start again.</p>
+        <p>The rule costs us time and a good many drafts. It saves our clients far more, because the work that survives it is the work people remember, share and act on.</p>
+        <p>It is the difference between a post that gets scrolled past and one that gets forwarded to the family WhatsApp group.</p>
+        <p><strong>We discard the safe ideas, so you can launch the brave ones.</strong></p>
+      </div>
+      <div class="ad-foot">
+        <a href="#contact" class="more">Have a brief others found too difficult? We would like to see it <span>→</span></a>
+        <img src="assets/logo-small.png" alt="Mumbai Creatives">
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="strip" aria-hidden="true"><div class="strip-track" id="strip">
+  <span>BRANDING <i>✦</i> SOCIAL <i>✦</i> FILM <i>✦</i> CAMPAIGNS <i>✦</i> WEB <i>✦</i> MADE IN MUMBAI <i>✦</i> </span>
+  <span>BRANDING <i>✦</i> SOCIAL <i>✦</i> FILM <i>✦</i> CAMPAIGNS <i>✦</i> WEB <i>✦</i> MADE IN MUMBAI <i>✦</i> </span>
+</div></div>
+
+<!-- SERVICES · after Piyush Pandey: speak the way India speaks -->
+<section class="services" id="services">
+  <div class="head">
+    <p class="lesson"><b>No. 4 · after Piyush Pandey</b><span>He taught Indian advertising to speak the way India speaks. Our services follow his lead.</span></p>
+    <h2 class="h2" data-words>What we <em>make.</em></h2>
+    <p class="head-sub">Five disciplines, one team. Select a service to see the detail.</p>
+  </div>
+  <ol class="svc" id="svc"></ol>
+</section>
+
+<!-- WORK · after George Lois: one big idea per page -->
+<section class="gallery" id="work">
+  <div class="gallery-pin">
+    <div class="head gallery-head">
+      <p class="lesson"><b>No. 5 · after George Lois</b><span>Lois said a big idea needs no explanation. Ogilvy said never run a picture without a caption. We follow both.</span></p>
+      <h2 class="h2" data-words>Selected <em>work.</em></h2>
+    </div>
+    <div class="room">
+      <div class="room-wall"></div>
+      <div class="room-track" id="track">
+        <figure><img src="assets/work-1.jpg" alt="Jewellery campaign poster"><figcaption>Jewellery campaign poster</figcaption></figure>
+        <figure><img src="assets/work-2.jpg" alt="Product shoot, hands holding jewellery"><figcaption>Product shoot</figcaption></figure>
+        <figure><img src="assets/work-3.jpg" alt="Magazine cover design"><figcaption>Magazine cover</figcaption></figure>
+        <figure><img src="assets/work-4.jpg" alt="Editorial portrait"><figcaption>Editorial portrait</figcaption></figure>
+        <figure><img src="assets/work-5.jpg" alt="Instagram grid design"><figcaption>Instagram grid</figcaption></figure>
+        <figure><img src="assets/work-6.jpg" alt="Brand campaign visual"><figcaption>Campaign key visual</figcaption></figure>
+        <figure class="wide"><img src="assets/work-7.jpg" alt="Magazine banner"><figcaption>Magazine banner</figcaption></figure>
+        <figure class="wide"><img src="assets/work-8.jpg" alt="Product model shot"><figcaption>Product model shot</figcaption></figure>
+      </div>
+    </div>
+    <p class="gallery-hint">Keep scrolling to move through the work.</p>
+  </div>
+</section>
+
+<!-- WHY · after Paula Scher: make it bigger -->
+<section class="why" id="why">
+  <div class="head">
+    <p class="lesson"><b>No. 6 · after Paula Scher</b><span>She wrote a book called Make It Bigger. We took the advice seriously.</span></p>
+    <h2 class="h2" data-words>Why <em>us.</em></h2>
+  </div>
+  <div class="why-rows">
+    <div class="why-row"><div class="grow"><span>Big.</span><span>Bigger.</span><strong>Biggest.</strong></div><p>The scale to run national campaigns, with the attention of a boutique studio.</p></div>
+    <div class="why-row"><div class="grow"><span>Loud.</span><span>Louder.</span><strong>Loudest.</strong></div><p>Work designed to be noticed, remembered and discussed. If it whispers, we are not finished.</p></div>
+    <div class="why-row"><div class="grow"><span>Fast.</span><span>Faster.</span><strong>Fastest.</strong></div><p>We work on Mumbai time: decisive, responsive and built for tight launch windows.</p></div>
+  </div>
+</section>
+
+<!-- CONTACT · after Howard Gossage: let the reader answer back -->
+<section class="contact" id="contact">
+  <div class="coupon">
+    <i class="snip" id="snip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg></i>
+    <p class="lesson"><b>No. 7 · after Howard Gossage</b><span>He printed coupons in his ads so readers could reply. This one is yours.</span></p>
+    <h2 class="contact-title">
+      <span>Bol na.</span>
+      <span>What shall we</span>
+      <span><em>make together?</em></span>
+    </h2>
+    <form class="form madlib" id="form" novalidate>
+      <p>Hello, my name is <input type="text" name="name" autocomplete="name" placeholder="your name" aria-label="Your name" required>. You can reach me at <input type="email" name="email" autocomplete="email" placeholder="you@company.com" aria-label="Your email" required>. Here is the brief. A rough outline is fine:</p>
+      <textarea name="message" rows="3" placeholder="We're launching… and we need people to…" aria-label="The brief"></textarea>
+      <button type="submit" class="send magnetic"><span>Send the brief</span></button>
+      <p class="form-msg" id="formMsg" role="status"></p>
+    </form>
+    <p class="coupon-fine">Cut along the dotted line and post it to Mumbai. Or simply press send.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="footer-big" aria-hidden="true">MUMBAI CREATIVES</div>
+  <p class="colophon">Set in Fraunces, Anton and one blue pencil. Printed on the internet, in Mumbai. With thanks, and apologies, to Ogilvy, Bass, Bernbach, Pandey, Lois, Scher and Gossage.</p>
+  <div class="footer-row">
+    <img src="assets/logo-small.png" alt="Mumbai Creatives" class="footer-logo">
+    <nav aria-label="Social">
+      <a href="#">Instagram</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">Behance</a>
+    </nav>
+    <p>© 2026 Mumbai Creatives. India's biggest creative agency.</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js?v=17"></script>
+<script src="flair.js?v=17"></script>
+<script src="guide.js?v=17"></script>
+</body>
+</html>
