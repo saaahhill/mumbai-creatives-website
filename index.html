@@ -8,42 +8,19 @@
 <link rel="icon" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=18">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=19">
 </head>
-<body class="is-loading">
-
-<!-- LOADER -->
-<div class="loader" id="loader">
-  <div class="loader-row">
-    <span class="loader-word">Going to press</span>
-    <span class="loader-bar"><i id="loaderDot"></i><b id="loaderFill"></b></span>
-    <span class="loader-num"><span id="loaderNum">0</span><sup>%</sup></span>
-  </div>
-  <p class="loader-note">Preparing your proof…</p>
-  <div class="orbit" id="orbit" aria-hidden="true">
-    <img src="assets/work-1.jpg" alt=""><img src="assets/work-5.jpg" alt=""><img src="assets/work-4.jpg" alt=""><img src="assets/work-3.jpg" alt="">
-    <img src="assets/work-2.jpg" alt=""><img src="assets/work-8.jpg" alt=""><img src="assets/work-6.jpg" alt=""><img src="assets/work-7.jpg" alt="">
-  </div>
-</div>
-
-<div class="progress" id="progress"></div>
+<body>
 <div class="crops" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 
-<!-- WALKER: the logo guy (see guide.js) -->
-<div class="walker" id="walker" aria-hidden="true">
-  <p class="walker-bubble" id="walkerBubble"></p>
-  <div class="w-air"><div class="w-squash"><div class="w-flip">
-    <img class="p-stand" src="assets/guy-stand.png" alt="">
-    <img class="p-walk" src="assets/guy-walk.png" alt="">
-    <img class="p-jump" src="assets/guy-jump.png" alt="">
-  </div></div></div>
-  <i class="walker-shadow"></i>
+<div class="mascot" data-pose="front" data-side="right" aria-hidden="true">
+  <span class="mascot-sprite"></span>
 </div>
 
 <!-- NAV -->
 <header class="nav" id="nav">
-  <a href="#top" class="nav-logo" aria-label="Mumbai Creatives home"><img class="logo-full" src="assets/logo-small.png" alt="Mumbai Creatives"><img class="logo-text" src="assets/logo-text.png" alt="" aria-hidden="true"></a>
+  <a href="#top" class="nav-logo" aria-label="Mumbai Creatives home"><img src="assets/logo-small.webp" width="320" height="239" alt="Mumbai Creatives"></a>
   <nav class="nav-links" aria-label="Main">
     <a href="#welcome">Showreel</a>
     <a href="#services">Services</a>
@@ -52,13 +29,13 @@
   </nav>
   <div class="nav-right">
     <a href="#contact" class="nav-ghost">Contact</a>
-    <a href="#contact" class="btn btn-sm magnetic nav-cta"><span>Start a project</span></a>
+    <a href="#contact" class="btn btn-sm nav-cta"><span>Start a project</span></a>
     <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-ico" aria-hidden="true"><i></i><i></i></span><b id="menuLabel">Menu</b></button>
   </div>
 </header>
 
 <!-- MOBILE MENU -->
-<div class="menu" id="menu" aria-hidden="true" inert>
+<div class="menu" id="menu" hidden>
   <nav class="menu-links" aria-label="Mobile">
     <a href="#welcome"><small>01</small><span>Showreel</span></a>
     <a href="#services"><small>02</small><span>Services</span></a>
@@ -85,33 +62,31 @@
 
   <div class="hero-grid">
     <h1 class="hero-title" aria-label="India's biggest creative agency makes brands impossible to scroll past.">
-      <span class="line" data-words>India's <mark class="hi">biggest</mark></span>
-      <span class="line" data-words>creative agency makes</span>
-      <span class="line"><span data-words>brands</span> <span class="edit"><s class="cut">easy</s><em class="ins">impossible</em></span></span>
-      <span class="line" data-words>to scroll past.</span>
+      <span class="line">India's <mark class="hi">biggest</mark></span>
+      <span class="line">creative agency makes</span>
+      <span class="line"><span>brands</span> <em class="ins">impossible</em></span>
+      <span class="line">to scroll past.</span>
     </h1>
     <div class="hero-side">
       <p class="lesson"><b>No. 1 · after David Ogilvy</b><span>Five times as many people read the headline as the body copy. So we put the whole pitch in the headline.</span></p>
       <p class="hero-sub">Brand identity, social, film and integrated campaigns for companies that need to be noticed. Built in Mumbai, delivered across India.</p>
       <div class="hero-act">
-        <a href="#contact" class="btn magnetic hero-cta"><span>Start a project</span></a>
+        <a href="#contact" class="btn hero-cta"><span>Start a project</span></a>
         <a href="#welcome" class="more">or watch our showreel <span>↓</span></a>
       </div>
     </div>
   </div>
 
-  <div class="rope" id="rope" aria-label="What we make">
-    <svg aria-hidden="true"><path id="ropePath"/></svg>
-    <p class="rope-note dsk" aria-hidden="true">recent work, hot off the press. drag to browse <svg viewBox="0 0 60 26" fill="none"><path d="M3 10C18 2 38 4 54 16M44 17L55 17L52 6" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" pathLength="1"/></svg></p>
+  <div class="hero-proofs" aria-label="A preview of our work">
+    <figure><img src="assets/work-1.webp" width="548" height="680" alt=""><figcaption>Branding</figcaption></figure>
+    <figure><img src="assets/work-5.webp" width="680" height="680" alt=""><figcaption>Social</figcaption></figure>
+    <figure><img src="assets/work-4.webp" width="548" height="680" alt=""><figcaption>Film</figcaption></figure>
   </div>
 
   <div class="logos" aria-label="Brands we've worked with">
     <b class="logos-lab">Trusted by</b>
-    <div class="logos-mask">
-      <div class="logos-track" id="logos">
-        <span class="lg1">AURELIS</span><span class="lg2">Liora</span><span class="lg3">ETERNO JEWELS</span><span class="lg4">rawbuzz</span><span class="lg5">Dogs World</span><span class="lg6">AURELIS MEDIA</span>
-        <span class="lg1" aria-hidden="true">AURELIS</span><span class="lg2" aria-hidden="true">Liora</span><span class="lg3" aria-hidden="true">ETERNO JEWELS</span><span class="lg4" aria-hidden="true">rawbuzz</span><span class="lg5" aria-hidden="true">Dogs World</span><span class="lg6" aria-hidden="true">AURELIS MEDIA</span>
-      </div>
+    <div class="logos-track">
+      <span class="lg1">AURELIS</span><span class="lg2">Liora</span><span class="lg3">ETERNO JEWELS</span><span class="lg4">rawbuzz</span><span class="lg5">Dogs World</span><span class="lg6">AURELIS MEDIA</span>
     </div>
   </div>
 </section>
@@ -120,22 +95,18 @@
 <section class="welcome" id="welcome">
   <div class="head">
     <p class="lesson"><b>No. 2 · after Saul Bass</b><span>He turned opening titles into the most memorable part of the film. So we open with ours.</span></p>
-    <h2 class="h2" data-words>Roll the <em>film.</em></h2>
+    <h2 class="h2">Roll the <em>film.</em></h2>
     <p class="head-sub">A short introduction to who we are and how we work.</p>
   </div>
   <figure class="tv" id="tv">
     <div class="tv-frame">
       <div class="tv-screen">
-        <video id="tvVideo" src="assets/welcome.mp4" poster="assets/welcome-poster.jpg" muted loop playsinline preload="metadata"></video>
-        <span class="tv-tint"></span><span class="tv-dots"></span>
+        <img class="tv-poster" src="assets/welcome-poster.webp" width="960" height="569" alt="" loading="lazy" decoding="async">
+        <span class="tv-tint" aria-hidden="true"></span>
+        <video id="tvVideo" data-src="assets/welcome.mp4" preload="none" controls playsinline hidden aria-label="Mumbai Creatives showreel"></video>
         <button class="tv-play" id="tvPlay" type="button" aria-label="Play the showreel with sound"><b>▶</b><em>Play with sound</em></button>
-        <span class="tv-rec"><i></i> MC-TV</span>
+        <span class="tv-rec" aria-hidden="true"><i></i> MC-TV</span>
       </div>
-    </div>
-    <div class="tv-bar">
-      <span id="tvTime">00:00</span>
-      <b><i id="tvProg"></i></b>
-      <button type="button" id="tvSound">Sound off</button>
     </div>
     <figcaption class="cap"><b>Fig. 1</b>The Mumbai Creatives showreel. Best with the sound on.</figcaption>
   </figure>
@@ -175,49 +146,172 @@
       </div>
       <div class="ad-foot">
         <a href="#contact" class="more">Have a brief others found too difficult? We would like to see it <span>→</span></a>
-        <img src="assets/logo-small.png" alt="Mumbai Creatives">
+        <img src="assets/logo-small.webp" width="320" height="239" alt="Mumbai Creatives" loading="lazy" decoding="async">
       </div>
     </article>
   </div>
 </section>
 
-<!-- MARQUEE -->
-<div class="strip" aria-hidden="true"><div class="strip-track" id="strip">
-  <span>BRANDING <i>✦</i> SOCIAL <i>✦</i> FILM <i>✦</i> CAMPAIGNS <i>✦</i> WEB <i>✦</i> MADE IN MUMBAI <i>✦</i> </span>
-  <span>BRANDING <i>✦</i> SOCIAL <i>✦</i> FILM <i>✦</i> CAMPAIGNS <i>✦</i> WEB <i>✦</i> MADE IN MUMBAI <i>✦</i> </span>
-</div></div>
+<div class="strip" aria-hidden="true">
+  <div class="strip-track">BRANDING <i>✦</i> SOCIAL <i>✦</i> FILM <i>✦</i> CAMPAIGNS <i>✦</i> WEB <i>✦</i> MADE IN MUMBAI</div>
+</div>
 
 <!-- SERVICES · after Piyush Pandey: speak the way India speaks -->
 <section class="services" id="services">
   <div class="head">
     <p class="lesson"><b>No. 4 · after Piyush Pandey</b><span>He taught Indian advertising to speak the way India speaks. Our services follow his lead.</span></p>
-    <h2 class="h2" data-words>What we <em>make.</em></h2>
+    <h2 class="h2">What we <em>make.</em></h2>
     <p class="head-sub">Five disciplines, one team. Select a service to see the detail.</p>
   </div>
-  <ol class="svc" id="svc"></ol>
+  <ol class="svc">
+    <li class="svc-row">
+      <details name="services" open>
+        <summary class="svc-top">
+          <span class="svc-no">01</span>
+          <span class="svc-name">Branding</span>
+          <span class="svc-hook">Identities people recognise at a glance.</span>
+          <span class="svc-plus" aria-hidden="true">+</span>
+        </summary>
+        <div class="svc-body">
+          <figure class="svc-fig">
+            <div class="svc-frame"><img src="assets/work-1.webp" alt="" loading="lazy" decoding="async"></div>
+            <figcaption class="cap"><b>Branding</b>Jewellery campaign poster.</figcaption>
+          </figure>
+          <div class="svc-copy">
+            <p class="dropcap">A brand is what people say about you when you are not in the room. We shape that perception and build the system behind it: naming, identity, colour, typography and tone of voice. The full kundli.</p>
+            <ul class="svc-list"><li>Naming &amp; visual identity</li><li>Brand strategy &amp; positioning</li><li>Packaging design</li><li>Brand guidelines your team will use</li></ul>
+          </div>
+          <div class="svc-steps">
+            <h4>How it goes down</h4>
+              <div><span>01</span><p><b>Discover</b><em>Research into your market, audience and competitors</em></p></div>
+              <div><span>02</span><p><b>Define</b><em>Three distinct creative routes, each with a clear rationale</em></p></div>
+              <div><span>03</span><p><b>Deliver</b><em>A complete, production-ready asset library</em></p></div>
+          </div>
+        </div>
+      </details>
+    </li>
+    <li class="svc-row">
+      <details name="services">
+        <summary class="svc-top">
+          <span class="svc-no">02</span>
+          <span class="svc-name">Social Media</span>
+          <span class="svc-hook">Content built for the feed, and the group chat.</span>
+          <span class="svc-plus" aria-hidden="true">+</span>
+        </summary>
+        <div class="svc-body">
+          <figure class="svc-fig">
+            <div class="svc-frame"><img src="assets/work-5.webp" alt="" loading="lazy" decoding="async"></div>
+            <figcaption class="cap"><b>Social Media</b>Instagram grid design.</figcaption>
+          </figure>
+          <div class="svc-copy">
+            <p class="dropcap">We plan social like a film release: months of strategy, executed so it feels effortless. The measure of success is simple. Content that people save, share and talk about.</p>
+            <ul class="svc-list"><li>Content strategy &amp; calendars</li><li>Posts, carousels &amp; grid design</li><li>Copywriting with a distinct voice</li><li>Community management &amp; reporting</li></ul>
+          </div>
+          <div class="svc-steps">
+            <h4>How it goes down</h4>
+              <div><span>01</span><p><b>Plan</b><em>Content pillars, calendar and tone agreed upfront</em></p></div>
+              <div><span>02</span><p><b>Produce</b><em>Designed, written and scheduled by one team</em></p></div>
+              <div><span>03</span><p><b>Optimise</b><em>Monthly reporting with clear actions on what to change</em></p></div>
+          </div>
+        </div>
+      </details>
+    </li>
+    <li class="svc-row">
+      <details name="services">
+        <summary class="svc-top">
+          <span class="svc-no">03</span>
+          <span class="svc-name">Reels &amp; Film</span>
+          <span class="svc-hook">Stories designed to win the first second.</span>
+          <span class="svc-plus" aria-hidden="true">+</span>
+        </summary>
+        <div class="svc-body">
+          <figure class="svc-fig">
+            <div class="svc-frame"><img src="assets/work-4.webp" alt="" loading="lazy" decoding="async"></div>
+            <figcaption class="cap"><b>Reels &amp; Film</b>Editorial portrait.</figcaption>
+          </figure>
+          <div class="svc-copy">
+            <p class="dropcap">Audiences decide within a second whether to keep watching. We script for that moment, then earn the attention that follows. Scripting, production, editing and grading are all handled in-house.</p>
+            <ul class="svc-list"><li>Concepts &amp; scripts</li><li>Production at any scale</li><li>Editing, grading &amp; sound design</li><li>Trend-led formats, chosen selectively</li></ul>
+          </div>
+          <div class="svc-steps">
+            <h4>How it goes down</h4>
+              <div><span>01</span><p><b>Script</b><em>The opening line comes first</em></p></div>
+              <div><span>02</span><p><b>Shoot</b><em>Our crew or yours, to the same standard</em></p></div>
+              <div><span>03</span><p><b>Edit</b><em>Cut until every frame earns its place</em></p></div>
+          </div>
+        </div>
+      </details>
+    </li>
+    <li class="svc-row">
+      <details name="services">
+        <summary class="svc-top">
+          <span class="svc-no">04</span>
+          <span class="svc-name">Campaigns</span>
+          <span class="svc-hook">One idea, strong enough for every channel.</span>
+          <span class="svc-plus" aria-hidden="true">+</span>
+        </summary>
+        <div class="svc-body">
+          <figure class="svc-fig">
+            <div class="svc-frame"><img src="assets/work-3.webp" alt="" loading="lazy" decoding="async"></div>
+            <figcaption class="cap"><b>Campaigns</b>Magazine cover design.</figcaption>
+          </figure>
+          <div class="svc-copy">
+            <p class="dropcap">A great campaign rests on one idea: big enough for a hoarding on the Sea Link, sharp enough to work as a meme. If it needs a paragraph of explanation, we keep working.</p>
+            <ul class="svc-list"><li>Campaign concepts</li><li>Key visuals &amp; brand films</li><li>Launch planning</li><li>Creator partnerships</li></ul>
+          </div>
+          <div class="svc-steps">
+            <h4>How it goes down</h4>
+              <div><span>01</span><p><b>Concept</b><em>One line that carries the entire campaign</em></p></div>
+              <div><span>02</span><p><b>Craft</b><em>Photography, design and film produced together</em></p></div>
+              <div><span>03</span><p><b>Launch</b><em>A coordinated roll-out across every channel</em></p></div>
+          </div>
+        </div>
+      </details>
+    </li>
+    <li class="svc-row">
+      <details name="services">
+        <summary class="svc-top">
+          <span class="svc-no">05</span>
+          <span class="svc-name">Web &amp; Design</span>
+          <span class="svc-hook">Websites and decks that move people to act.</span>
+          <span class="svc-plus" aria-hidden="true">+</span>
+        </summary>
+        <div class="svc-body">
+          <figure class="svc-fig">
+            <div class="svc-frame"><img src="assets/work-2.webp" alt="" loading="lazy" decoding="async"></div>
+            <figcaption class="cap"><b>Web &amp; Design</b>Product shoot.</figcaption>
+          </figure>
+          <div class="svc-copy">
+            <p class="dropcap">Websites with the motion and polish of this one. Pitch decks that win the room. Design that works as well on an old phone as it does on a studio monitor.</p>
+            <ul class="svc-list"><li>Websites</li><li>Landing pages</li><li>Pitch &amp; investor decks</li><li>Motion graphics</li></ul>
+          </div>
+          <div class="svc-steps">
+            <h4>How it goes down</h4>
+              <div><span>01</span><p><b>Map</b><em>Structure and user journeys, defined first</em></p></div>
+              <div><span>02</span><p><b>Make</b><em>Design, motion and copy developed together</em></p></div>
+              <div><span>03</span><p><b>Launch</b><em>Tested across devices, then released</em></p></div>
+          </div>
+        </div>
+      </details>
+    </li>
+  </ol>
 </section>
 
 <!-- WORK · after George Lois: one big idea per page -->
 <section class="gallery" id="work">
-  <div class="gallery-pin">
-    <div class="head gallery-head">
+  <div class="head gallery-head">
       <p class="lesson"><b>No. 5 · after George Lois</b><span>Lois said a big idea needs no explanation. Ogilvy said never run a picture without a caption. We follow both.</span></p>
-      <h2 class="h2" data-words>Selected <em>work.</em></h2>
-    </div>
-    <div class="room">
-      <div class="room-wall"></div>
-      <div class="room-track" id="track">
-        <figure><img src="assets/work-1.jpg" alt="Jewellery campaign poster"><figcaption>Jewellery campaign poster</figcaption></figure>
-        <figure><img src="assets/work-2.jpg" alt="Product shoot, hands holding jewellery"><figcaption>Product shoot</figcaption></figure>
-        <figure><img src="assets/work-3.jpg" alt="Magazine cover design"><figcaption>Magazine cover</figcaption></figure>
-        <figure><img src="assets/work-4.jpg" alt="Editorial portrait"><figcaption>Editorial portrait</figcaption></figure>
-        <figure><img src="assets/work-5.jpg" alt="Instagram grid design"><figcaption>Instagram grid</figcaption></figure>
-        <figure><img src="assets/work-6.jpg" alt="Brand campaign visual"><figcaption>Campaign key visual</figcaption></figure>
-        <figure class="wide"><img src="assets/work-7.jpg" alt="Magazine banner"><figcaption>Magazine banner</figcaption></figure>
-        <figure class="wide"><img src="assets/work-8.jpg" alt="Product model shot"><figcaption>Product model shot</figcaption></figure>
-      </div>
-    </div>
-    <p class="gallery-hint">Keep scrolling to move through the work.</p>
+      <h2 class="h2">Selected <em>work.</em></h2>
+  </div>
+  <div class="work-grid">
+    <figure><img src="assets/work-1.webp" width="548" height="680" loading="lazy" decoding="async" alt="Jewellery campaign poster"><figcaption>Jewellery campaign poster</figcaption></figure>
+    <figure><img src="assets/work-2.webp" width="680" height="680" loading="lazy" decoding="async" alt="Product shoot, hands holding jewellery"><figcaption>Product shoot</figcaption></figure>
+    <figure><img src="assets/work-3.webp" width="544" height="680" loading="lazy" decoding="async" alt="Magazine cover design"><figcaption>Magazine cover</figcaption></figure>
+    <figure><img src="assets/work-4.webp" width="548" height="680" loading="lazy" decoding="async" alt="Editorial portrait"><figcaption>Editorial portrait</figcaption></figure>
+    <figure><img src="assets/work-5.webp" width="680" height="680" loading="lazy" decoding="async" alt="Instagram grid design"><figcaption>Instagram grid</figcaption></figure>
+    <figure><img src="assets/work-6.webp" width="680" height="680" loading="lazy" decoding="async" alt="Brand campaign visual"><figcaption>Campaign key visual</figcaption></figure>
+    <figure><img src="assets/work-7.webp" width="680" height="383" loading="lazy" decoding="async" alt="Magazine banner"><figcaption>Magazine banner</figcaption></figure>
+    <figure><img src="assets/work-8.webp" width="680" height="456" loading="lazy" decoding="async" alt="Product model shot"><figcaption>Product model shot</figcaption></figure>
   </div>
 </section>
 
@@ -225,7 +319,7 @@
 <section class="why" id="why">
   <div class="head">
     <p class="lesson"><b>No. 6 · after Paula Scher</b><span>She wrote a book called Make It Bigger. We took the advice seriously.</span></p>
-    <h2 class="h2" data-words>Why <em>us.</em></h2>
+    <h2 class="h2">Why <em>us.</em></h2>
   </div>
   <div class="why-rows">
     <div class="why-row"><div class="grow"><span>Big.</span><span>Bigger.</span><strong>Biggest.</strong></div><p>The scale to run national campaigns, with the attention of a boutique studio.</p></div>
@@ -255,7 +349,7 @@
   <div class="footer-big" aria-hidden="true">MUMBAI CREATIVES</div>
   <p class="colophon">Set in Fraunces, Anton and one blue pencil. Printed on the internet, in Mumbai. With thanks, and apologies, to Ogilvy, Bass, Bernbach, Pandey, Lois, Scher and Gossage.</p>
   <div class="footer-row">
-    <img src="assets/logo-small.png" alt="Mumbai Creatives" class="footer-logo">
+    <img src="assets/logo-small.webp" width="320" height="239" alt="Mumbai Creatives" class="footer-logo" loading="lazy" decoding="async">
     <nav aria-label="Social">
       <a href="#">Instagram</a>
       <a href="#">LinkedIn</a>
@@ -265,14 +359,6 @@
   </div>
 </footer>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"
-        integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt" crossorigin="anonymous"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"
-        integrity="sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d" crossorigin="anonymous"></script>
-<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"
-        integrity="sha384-B2WBjDzEjJpYvhmi2UyEn7rektqkf5suS6sNoyyrf0EBAwBHdkiXxIlU0V5Ru2ed" crossorigin="anonymous"></script>
-<script src="main.js?v=18"></script>
-<script src="flair.js?v=17"></script>
-<script src="guide.js?v=17"></script>
+<script defer src="main.js?v=19"></script>
 </body>
 </html>
