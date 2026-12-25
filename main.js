@@ -53,55 +53,7 @@ playButton.addEventListener('click', async () => {
   }
 });
 
-const mascot = document.querySelector('.mascot');
-const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-const sections = new Map([
-  ['hero', { side: 'right', pose: 'front' }],
-  ['welcome', { side: 'left', pose: 'front' }],
-  ['about', { side: 'right', pose: 'front' }],
-  ['services', { side: 'left', pose: 'front' }],
-  ['work', { side: 'right', pose: 'crouch' }],
-  ['why', { side: 'left', pose: 'front' }],
-  ['contact', { side: 'right', pose: 'sit' }]
-]);
-
-let activeSection;
-let arrival;
-
-function moveMascot(section) {
-  if (section === activeSection) return;
-  activeSection = section;
-  const { side, pose } = sections.get(section);
-  const moves = side !== mascot.dataset.side;
-  clearTimeout(arrival);
-  mascot.dataset.side = side;
-  if (!moves || reducedMotion.matches) {
-    mascot.dataset.pose = pose;
-    return;
-  }
-  mascot.dataset.pose = 'walk';
-  arrival = setTimeout(() => { mascot.dataset.pose = pose; }, 680);
-}
-
 if ('IntersectionObserver' in window) {
-  let sectionObserver;
-  function observeSections() {
-    sectionObserver?.disconnect();
-    const margin = Math.floor(innerHeight * 0.45);
-    const visible = new Set();
-    sectionObserver = new IntersectionObserver(entries => {
-      for (const entry of entries) {
-        if (entry.isIntersecting) visible.add(entry.target.id);
-        else visible.delete(entry.target.id);
-      }
-      const section = Array.from(visible).at(-1);
-      if (section) moveMascot(section);
-    }, { rootMargin: `-${margin}px 0px -${margin}px 0px` });
-    sections.forEach((_, id) => sectionObserver.observe(document.getElementById(id)));
-  }
-  observeSections();
-  window.addEventListener('resize', observeSections);
-
   new IntersectionObserver(([entry]) => {
     if (!entry.isIntersecting && !video.paused) video.pause();
   }, { threshold: 0.15 }).observe(screen);

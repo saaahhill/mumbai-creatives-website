@@ -9,14 +9,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=19">
+<link rel="stylesheet" href="style.css?v=20">
 </head>
 <body>
 <div class="crops" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-
-<div class="mascot" data-pose="front" data-side="right" aria-hidden="true">
-  <span class="mascot-sprite"></span>
-</div>
 
 <!-- NAV -->
 <header class="nav" id="nav">
@@ -52,7 +48,7 @@
 <main id="top">
 
 <!-- HERO · after Ogilvy: the headline does the selling -->
-<section class="hero" id="hero">
+<section class="hero" id="hero" data-guide="Scroll with me to meet the studio.">
   <div class="dateline" aria-hidden="true">
     <span>Mumbai edition</span>
     <span id="today">Today</span>
@@ -92,7 +88,7 @@
 </section>
 
 <!-- SHOWREEL · after Saul Bass: the opening is the film -->
-<section class="welcome" id="welcome">
+<section class="welcome" id="welcome" data-guide="Press play to watch our showreel.">
   <div class="head">
     <p class="lesson"><b>No. 2 · after Saul Bass</b><span>He turned opening titles into the most memorable part of the film. So we open with ours.</span></p>
     <h2 class="h2">Roll the <em>film.</em></h2>
@@ -113,7 +109,7 @@
 </section>
 
 <!-- ABOUT · after Bernbach: admit something, then prove it -->
-<section class="about" id="about">
+<section class="about" id="about" data-guide="See why we scrapped this ad.">
   <h2 class="statement" id="statement">
     <span class="row r1">India's biggest creative agency</span>
     <span class="row r2">runs on strategy, craft, <em>cutting chai</em></span>
@@ -157,7 +153,7 @@
 </div>
 
 <!-- SERVICES · after Piyush Pandey: speak the way India speaks -->
-<section class="services" id="services">
+<section class="services" id="services" data-guide="Tap a service to see how it works.">
   <div class="head">
     <p class="lesson"><b>No. 4 · after Piyush Pandey</b><span>He taught Indian advertising to speak the way India speaks. Our services follow his lead.</span></p>
     <h2 class="h2">What we <em>make.</em></h2>
@@ -298,7 +294,7 @@
 </section>
 
 <!-- WORK · after George Lois: one big idea per page -->
-<section class="gallery" id="work">
+<section class="gallery" id="work" data-guide="Browse our print and social work.">
   <div class="head gallery-head">
       <p class="lesson"><b>No. 5 · after George Lois</b><span>Lois said a big idea needs no explanation. Ogilvy said never run a picture without a caption. We follow both.</span></p>
       <h2 class="h2">Selected <em>work.</em></h2>
@@ -316,7 +312,7 @@
 </section>
 
 <!-- WHY · after Paula Scher: make it bigger -->
-<section class="why" id="why">
+<section class="why" id="why" data-guide="We go big and work fast.">
   <div class="head">
     <p class="lesson"><b>No. 6 · after Paula Scher</b><span>She wrote a book called Make It Bigger. We took the advice seriously.</span></p>
     <h2 class="h2">Why <em>us.</em></h2>
@@ -329,7 +325,7 @@
 </section>
 
 <!-- CONTACT · after Howard Gossage: let the reader answer back -->
-<section class="contact" id="contact">
+<section class="contact" id="contact" data-guide="Project inquiries are on pause.">
   <div class="coupon">
     <i class="snip" id="snip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg></i>
     <p class="lesson"><b>No. 7 · after Howard Gossage</b><span>He printed coupons in his ads so readers could reply.</span></p>
@@ -359,6 +355,16 @@
   </div>
 </footer>
 
-<script defer src="main.js?v=19"></script>
+<aside class="guide" aria-label="Site guide" hidden>
+  <canvas aria-hidden="true"></canvas>
+  <div class="guide-note" id="guideNote">
+    <span aria-hidden="true" class="guide-number"></span>
+    <span class="guide-line"></span>
+    <button type="button" aria-label="Hide guide" title="Hide guide"></button>
+  </div>
+  <button class="guide-return" type="button" aria-label="Show guide" title="Show guide" hidden>Guide</button>
+</aside>
+<script defer src="guide.js?v=20"></script>
+<script defer src="main.js?v=20"></script>
 </body>
 </html>

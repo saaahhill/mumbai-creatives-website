@@ -223,68 +223,55 @@ mark{background:none;color:inherit}
 .footer-row p{font:400 .85rem var(--sans);color:var(--mute)}
 .footer-logo{height:60px;width:auto}
 
-/* ---------- mascot ---------- */
-.mascot{
-  --mascot-height:clamp(76px,10vw,126px);
-  --mascot-width:calc(var(--mascot-height) * .66);
-  --mascot-gap:clamp(8px,1.8vw,26px);
-  position:fixed;
-  z-index:90;
-  left:var(--mascot-gap);
-  bottom:calc(12px + env(safe-area-inset-bottom));
-  width:var(--mascot-width);
-  height:var(--mascot-height);
-  pointer-events:none;
-  transition:transform .68s cubic-bezier(.4,0,.3,1);
+/* The shoes travel on the top edge of a one-line speech balloon. */
+.guide{
+  --size:clamp(108px,min(12vw,18vh),158px);
+  position:fixed;z-index:91;inset:auto 0 calc(14px + env(safe-area-inset-bottom));
+  pointer-events:none;height:44px;
 }
-.mascot[data-side=right]{transform:translateX(calc(100vw - var(--mascot-width) - 2 * var(--mascot-gap)))}
-.mascot-sprite{
-  position:absolute;
-  bottom:0;
-  left:50%;
-  display:block;
-  height:var(--pose-height);
-  aspect-ratio:var(--pose-ratio);
-  transform:translateX(-50%);
-  background-image:url("assets/mascot-sheet.webp");
-  background-repeat:no-repeat;
-  background-size:var(--pose-sheet-size);
-  background-position:var(--pose-sheet-position);
-  clip-path:var(--pose-outline);
+.guide canvas{position:absolute;left:0;bottom:100%;height:calc(var(--size)*1.1);width:auto;aspect-ratio:1}
+.guide-note,.guide-return{
+  position:absolute;background:var(--paper);border:2px solid var(--ink);border-radius:22px;
+  box-shadow:2px 3px 0 var(--ink);height:100%;display:flex;align-items:center;
 }
-.mascot[data-pose=walk] .mascot-sprite{animation:mascot-step .17s ease-in-out 4}
-.mascot[data-pose=walk][data-side=left] .mascot-sprite{scale:-1 1}
-.mascot[data-pose=front]{
-  --pose-ratio:274/619;
-  --pose-height:100.000%;
-  --pose-sheet-size:467.153% 115.347%;
-  --pose-sheet-position:5.467% 53.684%;
-  --pose-outline:polygon(1.09% 97.58%, 1.82% 92.73%, 10.58% 88.21%, 18.98% 84.49%, 17.88% 81.58%, 9.85% 68.34%, 9.12% 58.16%, 12.41% 48.30%, 17.15% 42.97%, 10.95% 40.23%, 12.04% 39.10%, 25.18% 29.56%, 33.94% 25.53%, 43.43% 23.75%, 36.86% 22.94%, 33.21% 19.71%, 21.17% 18.58%, 20.44% 11.63%, 25.55% 8.08%, 28.10% 4.36%, 38.32% 0.97%, 52.92% 0.16%, 62.77% 1.78%, 70.44% 5.49%, 72.63% 9.53%, 77.01% 11.15%, 77.37% 17.61%, 69.34% 19.39%, 66.06% 22.13%, 56.57% 23.75%, 68.25% 25.53%, 75.91% 29.40%, 89.42% 39.90%, 83.58% 42.97%, 91.24% 61.55%, 90.88% 66.24%, 82.48% 68.17%, 82.12% 78.51%, 83.58% 82.71%, 81.02% 85.62%, 91.97% 89.98%, 99.27% 94.67%, 99.64% 98.06%, 90.88% 99.84%, 71.90% 99.19%, 55.47% 96.61%, 51.09% 93.05%, 50.73% 88.53%, 48.18% 80.29%, 45.26% 86.43%, 45.62% 94.83%, 36.50% 97.58%, 19.71% 99.68%, 6.20% 99.35%);
+.guide-note{left:0;width:min(350px,calc(100% - 24px));padding-left:7px;gap:8px}
+.guide-number{
+  border-radius:50%;width:27px;height:27px;flex:none;display:grid;place-items:center;
+  background:var(--lime);font:700 20px/1 var(--hand);transform:rotate(-7deg);
 }
-.mascot[data-pose=walk]{
-  --pose-ratio:178/612;
-  --pose-height:98.869%;
-  --pose-sheet-size:719.101% 116.667%;
-  --pose-sheet-position:32.214% 50.980%;
-  --pose-outline:polygon(0.00% 68.95%, 2.25% 55.39%, 2.81% 40.69%, 6.74% 30.23%, 13.48% 24.18%, 16.85% 21.41%, 4.49% 19.93%, 5.06% 17.65%, 13.48% 16.01%, 4.49% 10.62%, 7.87% 5.39%, 19.66% 2.29%, 28.09% 0.82%, 47.75% 0.49%, 63.48% 2.45%, 71.91% 6.86%, 97.75% 6.54%, 99.44% 8.99%, 83.71% 11.27%, 80.90% 16.18%, 71.35% 21.73%, 60.11% 23.53%, 67.42% 26.80%, 74.72% 32.52%, 79.78% 41.99%, 80.34% 55.88%, 67.42% 58.50%, 65.73% 69.12%, 62.92% 80.72%, 67.98% 85.78%, 84.27% 87.91%, 96.63% 92.16%, 98.88% 96.90%, 91.57% 99.02%, 67.98% 99.84%, 36.52% 99.35%, 12.92% 97.22%, 11.24% 92.97%, 16.85% 88.07%, 12.92% 84.80%, 8.99% 80.72%, 14.04% 71.41%, 9.55% 64.71%, 5.62% 58.50%);
+.guide-line{font:500 clamp(12px,3.65vw,14px)/1.08 var(--sans);letter-spacing:-.012em;flex:1}
+.guide button{pointer-events:auto;cursor:pointer}
+.guide-note button{
+  border:0;background:transparent;display:grid;place-items:center;width:40px;height:42px;flex:none;
 }
-.mascot[data-pose=crouch]{
-  --pose-ratio:244/305;
-  --pose-height:49.273%;
-  --pose-sheet-size:524.590% 234.098%;
-  --pose-sheet-position:74.807% 17.604%;
-  --pose-outline:polygon(0.82% 64.26%, 2.87% 48.85%, 8.61% 35.41%, 20.49% 27.21%, 26.23% 20.66%, 27.46% 12.79%, 35.66% 3.93%, 47.95% 0.33%, 61.07% 1.31%, 69.67% 5.25%, 77.46% 15.41%, 80.74% 24.92%, 82.38% 32.13%, 88.11% 30.82%, 91.80% 31.80%, 93.44% 38.03%, 97.95% 41.64%, 94.26% 49.18%, 87.30% 53.77%, 73.77% 58.36%, 64.75% 59.67%, 65.16% 71.15%, 60.25% 81.97%, 68.03% 87.21%, 67.62% 92.79%, 55.33% 95.41%, 40.57% 94.75%, 34.02% 97.70%, 19.67% 99.67%, 13.11% 96.07%, 8.20% 88.85%, 9.02% 78.69%, 11.48% 74.43%, 4.10% 72.79%);
+.guide-note button::before,.guide-note button::after{
+  content:"";grid-area:1/1;width:14px;height:2px;background:var(--ink);transform:rotate(45deg);
 }
-.mascot[data-pose=sit]{
-  --pose-ratio:371/283;
-  --pose-height:45.719%;
-  --pose-sheet-size:345.013% 252.297%;
-  --pose-sheet-position:96.810% 44.780%;
-  --pose-outline:polygon(0.54% 76.68%, 2.16% 69.96%, 6.74% 66.43%, 12.94% 71.38%, 18.06% 82.33%, 22.64% 83.04%, 23.45% 74.56%, 27.76% 66.08%, 31.27% 55.12%, 35.85% 46.64%, 40.43% 44.17%, 47.71% 48.06%, 53.64% 55.48%, 49.87% 47.35%, 44.47% 40.99%, 42.32% 34.98%, 41.51% 23.32%, 44.74% 18.02%, 45.55% 10.60%, 47.71% 10.60%, 49.60% 21.20%, 51.75% 24.03%, 54.72% 21.55%, 51.21% 17.67%, 50.67% 14.49%, 54.18% 12.01%, 56.60% 5.30%, 62.26% 0.71%, 69.27% -0.71%, 75.20% 2.12%, 79.25% 9.54%, 81.13% 20.14%, 79.51% 28.27%, 84.64% 33.57%, 88.14% 46.29%, 85.71% 56.54%, 87.06% 69.26%, 90.84% 78.09%, 97.30% 80.92%, 100.00% 86.22%, 97.30% 90.46%, 90.57% 91.87%, 85.18% 88.34%, 79.78% 77.03%, 78.17% 83.39%, 73.85% 89.05%, 66.31% 91.52%, 54.45% 91.17%, 44.74% 92.93%, 34.50% 92.93%, 25.07% 97.88%, 19.41% 96.47%, 17.25% 99.65%, 11.59% 97.17%, 6.20% 92.23%);
+.guide-note button::after{transform:rotate(-45deg)}
+.guide-return{right:14px;padding:0 16px;font:600 14px var(--sans)}
+.guide-return::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--lime);border:1.5px solid;margin-right:7px}
+.guide-return:hover{background:var(--lime)}
+body:has(.guide:not([hidden])) .footer{padding-bottom:calc(228px + env(safe-area-inset-bottom))}
+@media (min-width:1100px){
+  .logos{padding-left:390px}
+  .contact{padding-top:clamp(32px,5vh,60px)}
+  .contact-title{font-size:clamp(3rem,min(6.6vw,9vh),5.4rem)}
+  .coupon{padding-block:clamp(32px,5vh,60px) 38px}
+  .logos-track{gap:12px clamp(16px,1.6vw,32px)}
 }
-@keyframes mascot-step{
-  0%,100%{transform:translate(-50%,0) rotate(-2deg)}
-  50%{transform:translate(-50%,-6%) rotate(2deg)}
+@media (max-width:1099px){
+  .logos{padding-bottom:74px}
+}
+@media (max-width:600px){
+  .guide-note{gap:5px}
+  body:has(.guide:not([hidden])) .footer{padding-bottom:calc(164px + env(safe-area-inset-bottom))}
+}
+.menu-open .guide,body:has(#tvVideo:playing) .guide{visibility:hidden}
+@media (max-width:600px),(max-height:550px){
+  .guide{--size:clamp(74px,11vh,100px);bottom:calc(10px + env(safe-area-inset-bottom))}
+}
+@media (prefers-reduced-motion:no-preference){
+  html{scroll-behavior:smooth}
 }
 @media (min-width:901px) and (max-width:1080px){
   .hero-title{font-size:clamp(2.5rem,5vw,3.3rem)}
@@ -344,7 +331,6 @@ mark{background:none;color:inherit}
 .menu-open .nav{background:transparent!important;box-shadow:none!important;transform:none!important}
 .menu-open .nav .nav-cta{opacity:0;pointer-events:none}
 body.menu-open{overflow:hidden}
-.menu-open .mascot{visibility:hidden}
 
 /* ---------- phones & tablets: menu, comfort, tap sizes ---------- */
 @media (max-width:900px){
@@ -362,7 +348,6 @@ body.menu-open{overflow:hidden}
   .why-row p{padding-top:8px}
 }
 @media (max-width:520px){
-  .mascot{--mascot-height:82px}
   .nav-cta{display:none}
   .dateline span:nth-child(1){display:none}
   .dateline{justify-content:center}
@@ -377,6 +362,5 @@ body.menu-open{overflow:hidden}
 @media (min-width:901px){.menu{display:none!important}}
 
 @media (prefers-reduced-motion:reduce){
-  .mascot,.svc-plus,.menu-ico i{transition:none}
-  .mascot[data-pose=walk] .mascot-sprite{animation:none}
+  .svc-plus,.menu-ico i{transition:none}
 }
