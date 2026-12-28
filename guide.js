@@ -203,7 +203,8 @@
     end();
   }
 
-  const poses = ['wave', 'point', 'think', 'point', 'think', 'point', 'salute'];
+  const poses = {hero: 'wave', welcome: 'point', about: 'think',
+    services: 'point', why: 'point', contact: 'salute'};
   function draw(phase, direction, drive, run, gesture, pose, t, talk, blink, load = 0) {
     const pitch = Math.sin(tau * (phase * 2 - .37));
     const dip = Math.cos(tau * (phase * 2 - .24));
@@ -318,7 +319,7 @@
     s.phase = (s.phase + Math.abs(delta) / mix(141, 294, s.run)) % 1;
     const index = Math.max(0, stops.findLastIndex(stop => s.y >= stop));
     showSection(index, now);
-    const next = poses[index] || 'point';
+    const next = poses[sections[index].id] || 'point';
     if (start || still || s.gesture < .025) pose = next;
     const show = pose === next && s.drive < .16;
     s.gesture = still ? 1 : approach(s.gesture, show ? 1 : 0, show ? 9 : 19);

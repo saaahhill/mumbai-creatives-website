@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20">
+<link rel="stylesheet" href="style.css?v=21">
 </head>
 <body>
 <div class="crops" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
@@ -20,7 +20,6 @@
   <nav class="nav-links" aria-label="Main">
     <a href="#welcome">Showreel</a>
     <a href="#services">Services</a>
-    <a href="#work">Work</a>
     <a href="#why">Why us</a>
   </nav>
   <div class="nav-right">
@@ -35,9 +34,8 @@
   <nav class="menu-links" aria-label="Mobile">
     <a href="#welcome"><small>01</small><span>Showreel</span></a>
     <a href="#services"><small>02</small><span>Services</span></a>
-    <a href="#work"><small>03</small><span>Work</span></a>
-    <a href="#why"><small>04</small><span>Why us</span></a>
-    <a href="#contact"><small>05</small><span>Contact</span></a>
+    <a href="#why"><small>03</small><span>Why us</span></a>
+    <a href="#contact"><small>04</small><span>Contact</span></a>
   </nav>
   <div class="menu-foot">
     <a href="#contact" class="btn"><span>Start a project</span></a>
@@ -56,29 +54,16 @@
     <span class="dsk">Price: one good brief</span>
   </div>
 
-  <div class="hero-grid">
-    <h1 class="hero-title" aria-label="India's biggest creative agency makes brands impossible to scroll past.">
-      <span class="line">India's <mark class="hi">biggest</mark></span>
-      <span class="line">creative agency makes</span>
-      <span class="line"><span>brands</span> <em class="ins">impossible</em></span>
-      <span class="line">to scroll past.</span>
-    </h1>
-    <div class="hero-side">
-      <p class="lesson"><b>No. 1 · after David Ogilvy</b><span>Five times as many people read the headline as the body copy. So we put the whole pitch in the headline.</span></p>
-      <p class="hero-sub">Brand identity, social, film and integrated campaigns for companies that need to be noticed. Built in Mumbai, delivered across India.</p>
-      <div class="hero-act">
-        <a href="#contact" class="btn hero-cta"><span>Start a project</span></a>
-        <a href="#welcome" class="more">or watch our showreel <span>↓</span></a>
-      </div>
+  <div class="hero-copy">
+    <h1 class="hero-title">India’s <mark class="hi">biggest</mark> <span>creative agency.</span></h1>
+    <p class="hero-tagline">We make brands <em>impossible</em> to scroll past.</p>
+    <p class="hero-sub">Brand identity, social, film and integrated campaigns for companies that need to be noticed. Built in Mumbai, delivered across India.</p>
+    <div class="hero-act">
+      <a href="#services" class="btn"><span>Explore services</span> <span aria-hidden="true">↓</span></a>
+      <a href="#welcome" class="more"><span aria-hidden="true">▶</span> Watch our showreel</a>
     </div>
   </div>
-
-  <div class="hero-proofs" aria-label="A preview of our work">
-    <figure><img src="assets/work-1.webp" width="548" height="680" alt=""><figcaption>Branding</figcaption></figure>
-    <figure><img src="assets/work-5.webp" width="680" height="680" alt=""><figcaption>Social</figcaption></figure>
-    <figure><img src="assets/work-4.webp" width="548" height="680" alt=""><figcaption>Film</figcaption></figure>
-  </div>
-
+  <p class="lesson hero-note"><b>No. 1 · after David Ogilvy</b><span>Five times as many people read the headline as the body copy. So we put the whole pitch in the headline.</span></p>
   <div class="logos" aria-label="Brands we've worked with">
     <b class="logos-lab">Trusted by</b>
     <div class="logos-track">
@@ -97,8 +82,6 @@
   <figure class="tv" id="tv">
     <div class="tv-frame">
       <div class="tv-screen">
-        <img class="tv-poster" src="assets/welcome-poster.webp" width="960" height="569" alt="" loading="lazy" decoding="async">
-        <span class="tv-tint" aria-hidden="true"></span>
         <video id="tvVideo" data-src="assets/welcome.mp4" preload="none" controls playsinline hidden aria-label="Mumbai Creatives showreel"></video>
         <button class="tv-play" id="tvPlay" type="button" aria-label="Play the showreel with sound"><b>▶</b><em>Play with sound</em></button>
         <span class="tv-rec" aria-hidden="true"><i></i> MC-TV</span>
@@ -109,7 +92,7 @@
 </section>
 
 <!-- ABOUT · after Bernbach: admit something, then prove it -->
-<section class="about" id="about" data-guide="See why we scrapped this ad.">
+<section class="about" id="about" data-guide="Here’s our one rule for good work.">
   <h2 class="statement" id="statement">
     <span class="row r1">India's biggest creative agency</span>
     <span class="row r2">runs on strategy, craft, <em>cutting chai</em></span>
@@ -119,21 +102,9 @@
   <div class="ad-wrap">
     <p class="lesson"><b>No. 3 · after Bill Bernbach</b><span>His agency sold a car with a one-word headline: "Lemon." Candour became the most persuasive tool in advertising. Here is ours.</span></p>
     <article class="ad" id="ad">
-      <div class="ad-stage">
-        <figure class="ad-pic" id="adPic">
-          <div class="dull" aria-hidden="true">
-            <i class="dull-burst">NEW!</i>
-            <b>Quality<br>you can<br>trust.</b>
-            <span>Terms and conditions apply.</span>
-            <em>YOUR LOGO</em>
-          </div>
-          <div class="stamp-pos" aria-hidden="true"><span class="stamp" id="stamp">Rejected</span></div>
-          <figcaption class="cap"><b>Fig. 2</b>The ad we chose not to make.</figcaption>
-        </figure>
-      </div>
       <h3 class="ad-head">Rejected.</h3>
       <div class="ad-cols">
-        <p class="dropcap">This ad never ran. It was competent: a tidy layout, the logo in the corner, a reassuring line about quality. Most clients would have approved it in the first round.</p>
+        <p class="dropcap">We once scrapped an ad with a tidy layout, the logo in the corner and a reassuring line about quality. Most clients would have approved it in the first round.</p>
         <p>That was the problem. It looked like an ad, and audiences have learned to ignore anything that looks like an ad.</p>
         <p>So we set it aside. That is our one house rule: if the work looks like advertising, we start again.</p>
         <p>The rule costs us time and a good many drafts. It saves our clients far more, because the work that survives it is the work people remember, share and act on.</p>
@@ -169,10 +140,6 @@
           <span class="svc-plus" aria-hidden="true">+</span>
         </summary>
         <div class="svc-body">
-          <figure class="svc-fig">
-            <div class="svc-frame"><img src="assets/work-1.webp" alt="" loading="lazy" decoding="async"></div>
-            <figcaption class="cap"><b>Branding</b>Jewellery campaign poster.</figcaption>
-          </figure>
           <div class="svc-copy">
             <p class="dropcap">A brand is what people say about you when you are not in the room. We shape that perception and build the system behind it: naming, identity, colour, typography and tone of voice. The full kundli.</p>
             <ul class="svc-list"><li>Naming &amp; visual identity</li><li>Brand strategy &amp; positioning</li><li>Packaging design</li><li>Brand guidelines your team will use</li></ul>
@@ -195,10 +162,6 @@
           <span class="svc-plus" aria-hidden="true">+</span>
         </summary>
         <div class="svc-body">
-          <figure class="svc-fig">
-            <div class="svc-frame"><img src="assets/work-5.webp" alt="" loading="lazy" decoding="async"></div>
-            <figcaption class="cap"><b>Social Media</b>Instagram grid design.</figcaption>
-          </figure>
           <div class="svc-copy">
             <p class="dropcap">We plan social like a film release: months of strategy, executed so it feels effortless. The measure of success is simple. Content that people save, share and talk about.</p>
             <ul class="svc-list"><li>Content strategy &amp; calendars</li><li>Posts, carousels &amp; grid design</li><li>Copywriting with a distinct voice</li><li>Community management &amp; reporting</li></ul>
@@ -221,10 +184,6 @@
           <span class="svc-plus" aria-hidden="true">+</span>
         </summary>
         <div class="svc-body">
-          <figure class="svc-fig">
-            <div class="svc-frame"><img src="assets/work-4.webp" alt="" loading="lazy" decoding="async"></div>
-            <figcaption class="cap"><b>Reels &amp; Film</b>Editorial portrait.</figcaption>
-          </figure>
           <div class="svc-copy">
             <p class="dropcap">Audiences decide within a second whether to keep watching. We script for that moment, then earn the attention that follows. Scripting, production, editing and grading are all handled in-house.</p>
             <ul class="svc-list"><li>Concepts &amp; scripts</li><li>Production at any scale</li><li>Editing, grading &amp; sound design</li><li>Trend-led formats, chosen selectively</li></ul>
@@ -247,10 +206,6 @@
           <span class="svc-plus" aria-hidden="true">+</span>
         </summary>
         <div class="svc-body">
-          <figure class="svc-fig">
-            <div class="svc-frame"><img src="assets/work-3.webp" alt="" loading="lazy" decoding="async"></div>
-            <figcaption class="cap"><b>Campaigns</b>Magazine cover design.</figcaption>
-          </figure>
           <div class="svc-copy">
             <p class="dropcap">A great campaign rests on one idea: big enough for a hoarding on the Sea Link, sharp enough to work as a meme. If it needs a paragraph of explanation, we keep working.</p>
             <ul class="svc-list"><li>Campaign concepts</li><li>Key visuals &amp; brand films</li><li>Launch planning</li><li>Creator partnerships</li></ul>
@@ -273,10 +228,6 @@
           <span class="svc-plus" aria-hidden="true">+</span>
         </summary>
         <div class="svc-body">
-          <figure class="svc-fig">
-            <div class="svc-frame"><img src="assets/work-2.webp" alt="" loading="lazy" decoding="async"></div>
-            <figcaption class="cap"><b>Web &amp; Design</b>Product shoot.</figcaption>
-          </figure>
           <div class="svc-copy">
             <p class="dropcap">Websites with the motion and polish of this one. Pitch decks that win the room. Design that works as well on an old phone as it does on a studio monitor.</p>
             <ul class="svc-list"><li>Websites</li><li>Landing pages</li><li>Pitch &amp; investor decks</li><li>Motion graphics</li></ul>
@@ -293,28 +244,10 @@
   </ol>
 </section>
 
-<!-- WORK · after George Lois: one big idea per page -->
-<section class="gallery" id="work" data-guide="Browse our print and social work.">
-  <div class="head gallery-head">
-      <p class="lesson"><b>No. 5 · after George Lois</b><span>Lois said a big idea needs no explanation. Ogilvy said never run a picture without a caption. We follow both.</span></p>
-      <h2 class="h2">Selected <em>work.</em></h2>
-  </div>
-  <div class="work-grid">
-    <figure><img src="assets/work-1.webp" width="548" height="680" loading="lazy" decoding="async" alt="Jewellery campaign poster"><figcaption>Jewellery campaign poster</figcaption></figure>
-    <figure><img src="assets/work-2.webp" width="680" height="680" loading="lazy" decoding="async" alt="Product shoot, hands holding jewellery"><figcaption>Product shoot</figcaption></figure>
-    <figure><img src="assets/work-3.webp" width="544" height="680" loading="lazy" decoding="async" alt="Magazine cover design"><figcaption>Magazine cover</figcaption></figure>
-    <figure><img src="assets/work-4.webp" width="548" height="680" loading="lazy" decoding="async" alt="Editorial portrait"><figcaption>Editorial portrait</figcaption></figure>
-    <figure><img src="assets/work-5.webp" width="680" height="680" loading="lazy" decoding="async" alt="Instagram grid design"><figcaption>Instagram grid</figcaption></figure>
-    <figure><img src="assets/work-6.webp" width="680" height="680" loading="lazy" decoding="async" alt="Brand campaign visual"><figcaption>Campaign key visual</figcaption></figure>
-    <figure><img src="assets/work-7.webp" width="680" height="383" loading="lazy" decoding="async" alt="Magazine banner"><figcaption>Magazine banner</figcaption></figure>
-    <figure><img src="assets/work-8.webp" width="680" height="456" loading="lazy" decoding="async" alt="Product model shot"><figcaption>Product model shot</figcaption></figure>
-  </div>
-</section>
-
 <!-- WHY · after Paula Scher: make it bigger -->
 <section class="why" id="why" data-guide="We go big and work fast.">
   <div class="head">
-    <p class="lesson"><b>No. 6 · after Paula Scher</b><span>She wrote a book called Make It Bigger. We took the advice seriously.</span></p>
+    <p class="lesson"><b>No. 5 · after Paula Scher</b><span>She wrote a book called Make It Bigger. We took the advice seriously.</span></p>
     <h2 class="h2">Why <em>us.</em></h2>
   </div>
   <div class="why-rows">
@@ -328,7 +261,7 @@
 <section class="contact" id="contact" data-guide="Project inquiries are on pause.">
   <div class="coupon">
     <i class="snip" id="snip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><line x1="20" y1="4" x2="8.12" y2="15.88"/><line x1="14.47" y1="14.48" x2="20" y2="20"/><line x1="8.12" y1="8.12" x2="12" y2="12"/></svg></i>
-    <p class="lesson"><b>No. 7 · after Howard Gossage</b><span>He printed coupons in his ads so readers could reply.</span></p>
+    <p class="lesson"><b>No. 6 · after Howard Gossage</b><span>He printed coupons in his ads so readers could reply.</span></p>
     <h2 class="contact-title">
       <span>Bol na.</span>
       <span>What shall we</span>
@@ -343,7 +276,7 @@
 <footer class="footer">
   <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
   <div class="footer-big" aria-hidden="true">MUMBAI CREATIVES</div>
-  <p class="colophon">Set in Fraunces, Anton and one blue pencil. Printed on the internet, in Mumbai. With thanks, and apologies, to Ogilvy, Bass, Bernbach, Pandey, Lois, Scher and Gossage.</p>
+  <p class="colophon">Set in Fraunces, Anton and one blue pencil. Printed on the internet, in Mumbai. With thanks, and apologies, to Ogilvy, Bass, Bernbach, Pandey, Scher and Gossage.</p>
   <div class="footer-row">
     <img src="assets/logo-small.webp" width="320" height="239" alt="Mumbai Creatives" class="footer-logo" loading="lazy" decoding="async">
     <nav aria-label="Social">
@@ -364,7 +297,7 @@
   </div>
   <button class="guide-return" type="button" aria-label="Show guide" title="Show guide" hidden>Guide</button>
 </aside>
-<script defer src="guide.js?v=20"></script>
-<script defer src="main.js?v=20"></script>
+<script defer src="guide.js?v=21"></script>
+<script defer src="main.js?v=21"></script>
 </body>
 </html>
